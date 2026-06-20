@@ -1,0 +1,2 @@
+Hiện tại phần frontend này đang hoạt động tốt, cả về layout và css. Tuy nhiên như bạn thấy, cấu trúc dự án không khác gì một intern đang tập tành viết code, không có custom hook, không có component chung rõ ràng, cái gì gôm chung được là gôm. 
+=> Tôi cần anh hỗ trợ refactor lại cấu trúc để đúng với clean architecture, tối ưu performance bằng các react hook chuẩn (memo, useMemo, useCallback, ...) nhưng vẫn giữ nguyên UI/UX vì giao diện đã đẹp và kết nói với Backend tốt
